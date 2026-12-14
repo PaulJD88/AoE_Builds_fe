@@ -1,59 +1,54 @@
-Project list:
+# Age of Empires IV Build Explorer
 
-# Button CSS changes
-- link improvements
-- general ui/ux improvements
-- include build buttons for url
-# Dropdown list CSS changes
-- general ui/ux improvements
-# API separation
-- api links to show relevant civ build
-# SQLite inclusion
-- link api to database
+A personal Vue.js project exploring a community-style build-order browser for **Age of Empires IV**.
 
+The idea is to help players browse build-order resources by civilisation and provide a simple form for creating and submitting their own build references.
 
-# age_builds_fe
+## What it includes
 
-## Project setup
-```
+- **Civilisation navigation** for the eight civilisations represented in the project: Abbasid Dynasty, Chinese, Delhi Sultanate, English, French, Holy Roman Empire, Mongols and Rus.
+- **Civilisation-specific views** to organise build information.
+- **Build creator form** with fields for civilisation, build name, reference URL and build description.
+- **Reusable Vue components**, including civilisation tiles, dropdown navigation and rating-related components.
+- **Vue Router** for navigation between views.
+
+## Technology
+
+- Vue.js 2
+- Vue CLI 4
+- Vue Router 3
+- JavaScript
+- SCSS
+- Font Awesome
+
+## Getting started
+
+You will need Node.js and npm installed.
+
+```bash
+git clone https://github.com/PaulJD88/AoE_Builds_fe.git
+cd AoE_Builds_fe
 npm install
-```
-
-### Compiles and hot-reloads for development
-```
 npm run serve
 ```
 
-### Compiles and minifies for production
-```
-npm run build
-```
+The development server will display the local address in the terminal.
 
-### Lints and fixes files
-```
+Other available scripts:
+
+```bash
+npm run build
 npm run lint
 ```
 
-### Customize configuration
-See [Configuration Reference](https://cli.vuejs.org/config/).
+## Project notes
 
-/* Color Theme Swatches in Hex */
-.Amazing-mystical-rising-fog-forest-trees-landscape-in-black-forest-(-Schwarzwald-)-Germany-panorama-banner-.--dark-mood-1-hex { color: #183540; }
-.Amazing-mystical-rising-fog-forest-trees-landscape-in-black-forest-(-Schwarzwald-)-Germany-panorama-banner-.--dark-mood-2-hex { color: #0A2126; }
-.Amazing-mystical-rising-fog-forest-trees-landscape-in-black-forest-(-Schwarzwald-)-Germany-panorama-banner-.--dark-mood-3-hex { color: #2C5159; }
-.Amazing-mystical-rising-fog-forest-trees-landscape-in-black-forest-(-Schwarzwald-)-Germany-panorama-banner-.--dark-mood-4-hex { color: #74888C; }
-.Amazing-mystical-rising-fog-forest-trees-landscape-in-black-forest-(-Schwarzwald-)-Germany-panorama-banner-.--dark-mood-5-hex { color: #D9D9D9; }
+This is an earlier personal development project and should be viewed as a prototype/learning exercise rather than a finished, production-ready service.
 
-/* Color Theme Swatches in RGBA */
-.Amazing-mystical-rising-fog-forest-trees-landscape-in-black-forest-(-Schwarzwald-)-Germany-panorama-banner-.--dark-mood-1-rgba { color: rgba(24, 52, 63, 1); }
-.Amazing-mystical-rising-fog-forest-trees-landscape-in-black-forest-(-Schwarzwald-)-Germany-panorama-banner-.--dark-mood-2-rgba { color: rgba(10, 33, 38, 1); }
-.Amazing-mystical-rising-fog-forest-trees-landscape-in-black-forest-(-Schwarzwald-)-Germany-panorama-banner-.--dark-mood-3-rgba { color: rgba(43, 80, 89, 1); }
-.Amazing-mystical-rising-fog-forest-trees-landscape-in-black-forest-(-Schwarzwald-)-Germany-panorama-banner-.--dark-mood-4-rgba { color: rgba(116, 135, 140, 1); }
-.Amazing-mystical-rising-fog-forest-trees-landscape-in-black-forest-(-Schwarzwald-)-Germany-panorama-banner-.--dark-mood-5-rgba { color: rgba(216, 216, 216, 1); }
+The build submission form currently sends data to a local development endpoint at `http://localhost:3000/builds`. A compatible local API is therefore required to exercise that part of the application. No hosted backend or live deployment is provided by this repository.
 
-/* Color Theme Swatches in HSLA */
-.Amazing-mystical-rising-fog-forest-trees-landscape-in-black-forest-(-Schwarzwald-)-Germany-panorama-banner-.--dark-mood-1-hsla { color: hsla(196, 44, 17, 1); }
-.Amazing-mystical-rising-fog-forest-trees-landscape-in-black-forest-(-Schwarzwald-)-Germany-panorama-banner-.--dark-mood-2-hsla { color: hsla(191, 57, 9, 1); }
-.Amazing-mystical-rising-fog-forest-trees-landscape-in-black-forest-(-Schwarzwald-)-Germany-panorama-banner-.--dark-mood-3-hsla { color: hsla(191, 34, 26, 1); }
-.Amazing-mystical-rising-fog-forest-trees-landscape-in-black-forest-(-Schwarzwald-)-Germany-panorama-banner-.--dark-mood-4-hsla { color: hsla(191, 9, 50, 1); }
-.Amazing-mystical-rising-fog-forest-trees-landscape-in-black-forest-(-Schwarzwald-)-Germany-panorama-banner-.--dark-mood-5-hsla { color: hsla(0, 0, 85, 1); }
+The project uses Vue 2 and an older Vue CLI toolchain. It has not been presented as a current production stack.
+
+## Repository
+
+[View the source code](https://github.com/PaulJD88/AoE_Builds_fe)
